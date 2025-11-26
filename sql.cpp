@@ -110,13 +110,6 @@ void TSqlObject::sqlLoad(std::map<std::string, client> &clients, std::string tab
             discount = resultSet->getDouble("discount");
             type = resultSet->getInt("type");
 
-            std::cout << name << std::endl;
-            std::cout << password << std::endl;
-            std::cout << trafficConsumed << std::endl;
-            std::cout << costPerMb << std::endl;
-            std::cout << discount << std::endl;
-            std::cout << type << std::endl;
-
             int tarification = resultSet->getInt("tarification");
 
             tariff* thisTariff = nullptr;
